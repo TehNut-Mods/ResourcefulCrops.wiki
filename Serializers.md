@@ -35,7 +35,7 @@ Specifications for each serializer type that Resourceful Crops makes use of.
 * `id` **Required**
   * The block ID for this state. See the [ResourceLocation](https://github.com/TehNut/ResourcefulCrops/wiki/Serializers#resourcelocation) serializer.
 * `variant` **Optional**
-  * A map of property names to values.
+  * A map of property names to values, separated by commas.
 ***
 ## ItemStack
 ```
