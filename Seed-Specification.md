@@ -44,8 +44,8 @@ The primary format of a Seed.
   * `inputItems`
     * A list of specific items to use as a crafting material.
 * `outputs` - **Required**
-  * An array of `Output`s. See the [`Output` serializer](https://github.com/TehNut/ResourcefulCrops/wiki/JSON-Serializers#output)
+  * An array of `Output`s. See the `Output` [serializer](https://github.com/TehNut/ResourcefulCrops/wiki/Serializers)
 * `growthRequirement` - **Optional**
-  * Conditions that must be met in order for the crop to grow. Defaults to Wheat requirements. See the [`GrowthRequirement` serializer](https://github.com/TehNut/ResourcefulCrops/wiki/JSON-Serializers#growthrequirement)
+  * Conditions that must be met in order for the crop to grow. Defaults to Wheat requirements. See the `GrowthRequirement` [serializer](https://github.com/TehNut/ResourcefulCrops/wiki/Serializers)
 * `overrides` - **Optional**
-  * Customize the look of each item and block individually. Defaults to basic gray-scale textures. See the [`InfoOverride` serializer](https://github.com/TehNut/ResourcefulCrops/wiki/JSON-Serializers#infooverride)
+  * Customize the look of each item and block individually. Defaults to basic gray-scale textures. See the `InfoOverride` [serializer](https://github.com/TehNut/ResourcefulCrops/wiki/Serializers)
