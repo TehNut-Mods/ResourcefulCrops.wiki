@@ -55,3 +55,10 @@ Specifications for each serializer type that Resourceful Crops makes use of.
   * The damage value of this item. Defaults to `0`.
 `nbt` **Optional**
   * An NBT compound for this item. Uses the [Vanilla Minecraft NBT String format](http://minecraft.gamepedia.com/Tutorials/Command_NBT_tags). Defaults to `""`.
+***
+## GrowthRequirement 
+* `minLight` **Required**
+  * (Integer) Minimum light level needed for seed/crop growth to occur.
+* `maxLight` **Required**
+  * (Integer) Maximum light level needed to not be exceeded for seed/crop growth to occur.
+The "GrowthRequirement" serializer is optional in seed configs (defaults to `minLight=7`, `maxLight=15`) but if a GrowthRequirement is being specified, both minLight and maxLight are required parameters
