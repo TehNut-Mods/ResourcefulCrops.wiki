@@ -53,7 +53,7 @@ Specifications for each serializer type that Resourceful Crops makes use of.
   * The amount of this item. Defaults to `1`.
 * `meta` **Optional**
   * The damage value of this item. Defaults to `0`.
-`nbt` **Optional**
+* `nbt` **Optional**
   * An NBT compound for this item. Uses the [Vanilla Minecraft NBT String format](http://minecraft.gamepedia.com/Tutorials/Command_NBT_tags). Defaults to `""`.
 ***
 ## GrowthRequirement 
